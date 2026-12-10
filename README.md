@@ -57,7 +57,7 @@ Six students, BSc Information Technology:
 
 The whole group designed, built and tested the system together, and every member can explain every part of it.
 
-**Lecturers**.Mr Ahmed Jelil Conteh, Mr. Alusine T Lavalie
+**Lecturers:** Mr. Alusine T Lavalie (PROG211) and Mr. Ahmed Jelil Conteh (DCOMP114)
 
 
 ---
