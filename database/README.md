@@ -2,7 +2,7 @@
 
 This is the PostgreSQL backend for the **Digital Exam & Results Management System**, the PROG211 Object-Oriented Programming 1 project. The PyQt6 application stores all its data here.
 
-> DCOMP114 Database Systems group project ·Lecturer: Mr. Ahmed Jelil Conteh
+> DCOMP114 Database Systems group project · Lecturer:. Mr. Ahmed Jelil Conteh.
 ## What is in this folder
 
 | File | Contents |
