@@ -23,7 +23,7 @@ A desktop application that records students, lecturers, courses, exams, coursewo
 11. [Digital Public Goods (DPG) alignment](#11-digital-public-goods-dpg-alignment)
 12. [Accessibility](#12-accessibility)
 13. [License](#13-license)
-14. [Screenshots]_(#14-Screenshorts).
+14. [Screenshots](#14-screenshots)
 15. [Troubleshooting](#14-troubleshooting)
 
 
