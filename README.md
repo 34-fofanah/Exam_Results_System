@@ -717,49 +717,61 @@ The copyright belongs to the six named group members (2026).
 
 <img width="960" height="504" alt="image" src="https://github.com/user-attachments/assets/31562b22-becc-4e3c-b59d-2aaadadd571b" />
 
+
 **Dashboard**
 
 <img width="960" height="505" alt="image" src="https://github.com/user-attachments/assets/6835d3c2-2ba3-46b0-a7da-ac3a644ae328" />
+
 
 **Student**
 
 <img width="960" height="503" alt="image" src="https://github.com/user-attachments/assets/37a40aad-8515-46fa-bf09-441c23735685" />
 
+
 **Lecturers**
 
 <img width="959" height="502" alt="image" src="https://github.com/user-attachments/assets/17d1adf2-c633-4118-9075-9a0b56367700" />
+
 
 **Courses**
 
 <img width="959" height="505" alt="image" src="https://github.com/user-attachments/assets/f1b8e6d5-1be4-451c-9b1e-a5b5302eb96f" />
 
+
 **Assessments**
 
 <img width="960" height="505" alt="image" src="https://github.com/user-attachments/assets/b26b71fe-92ce-49af-b4c6-f490b58c2f78" />
+
 
 **Results**
 
 <img width="960" height="505" alt="image" src="https://github.com/user-attachments/assets/c32e7b50-60ee-4675-99bf-99942b2ffc58" />
 
+
 **Student Report**
 
 <img width="959" height="505" alt="image" src="https://github.com/user-attachments/assets/5bce8d23-c11c-48d6-a563-271fbdb0850f" />
+
 
 **Database**
 
 <img width="960" height="505" alt="image" src="https://github.com/user-attachments/assets/4846fb18-26c8-4fed-9dfd-f35a34fd0f93" />
 
+
 **Settings**
 
 <img width="960" height="505" alt="image" src="https://github.com/user-attachments/assets/5f78360f-940d-41f5-8b35-6d584a1ceb48" />
+
 
 **About**
 
 <img width="406" height="260" alt="image" src="https://github.com/user-attachments/assets/d66c8f24-de9b-4e07-a357-4f5d3e79358d" />
 
+
 **PgAdmin Showing All The Tables**
 
 <img width="959" height="505" alt="image" src="https://github.com/user-attachments/assets/008ff0b9-64b0-4d1a-95a3-43b0b4d5b6c1" />
+
 
 **Showing Result of Students In PostgreSQL**
 
